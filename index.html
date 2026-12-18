@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CoreeStudio (고리스튜디오) — Indie Game Studio</title>
+  <meta name="description" content="CoreeStudio (고리스튜디오) is an independent game development studio creating fun and engaging mobile and PC games." />
+  
+  <!-- Google Search Console 소유권 확인용 메타 태그를 아래 줄에 붙여넣으세요 -->
+  <!-- <meta name="google-site-verification" content="여기에_인증코드_입력" /> -->
+
+  <style>
+    :root {
+      --bg: #0f1115;
+      --surface: #181c24;
+      --border: #262c38;
+      --text: #e6e9ef;
+      --muted: #9aa3b2;
+      --accent: #4f8cff;
+      --accent-hover: #6ea1ff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(15, 17, 21, 0.9);
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(8px);
+      z-index: 10;
+    }
+    .nav {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .logo span { color: var(--accent); }
+    .nav-links { display: flex; gap: 20px; }
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--text); }
+
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 64px 24px;
+    }
+    .hero {
+      padding: 40px 0 64px;
+      border-bottom: 1px solid var(--border);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: rgba(79, 140, 255, 0.12);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: 2.5rem;
+      line-height: 1.2;
+      margin-bottom: 16px;
+      letter-spacing: -0.03em;
+    }
+    .hero p {
+      color: var(--muted);
+      font-size: 1.1rem;
+      max-width: 640px;
+    }
+
+    section {
+      padding: 56px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    section:last-of-type { border-bottom: none; }
+    h2 {
+      font-size: 1.5rem;
+      margin-bottom: 24px;
+      letter-spacing: -0.02em;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+    }
+    .card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 8px;
+    }
+    .card .tag {
+      font-size: 0.78rem;
+      color: var(--accent);
+      margin-bottom: 12px;
+      display: inline-block;
+    }
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .contact-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px;
+    }
+    .contact-box p { margin-bottom: 8px; color: var(--muted); }
+    .contact-box a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .contact-box a:hover { color: var(--accent-hover); text-decoration: underline; }
+
+    .policy h3 {
+      font-size: 1.05rem;
+      margin: 20px 0 8px;
+      color: var(--text);
+    }
+    .policy p {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      text-align: center;
+      padding: 32px 24px;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <a href="#" class="logo">Coree<span>Studio</span></a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#games">Games</a>
+        <a href="#contact">Contact</a>
+        <a href="#privacy">Privacy Policy</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <span class="badge">Indie Game Development Studio</span>
+      <h1>CoreeStudio<br />고리스튜디오</h1>
+      <p>
+        We craft engaging, accessible indie games for mobile and PC platforms.<br />
+        모바일과 PC를 아우르는 재미있고 몰입감 있는 인디 게임을 개발합니다.
+      </p>
+    </div>
+
+    <section id="about">
+      <h2>About Us</h2>
+      <p style="color: var(--muted);">
+        CoreeStudio (고리스튜디오) is an independent game development studio based in South Korea.
+        We focus on tight core gameplay loops, polished game feel, and player-friendly experiences across RPG, action, and casual genres.
+      </p>
+    </section>
+
+    <section id="games">
+      <h2>Games &amp; Projects</h2>
+      <div class="grid">
+        <div class="card">
+          <span class="tag">Mobile · RPG / Auto-Battler</span>
+          <h3>Little Heroes (리틀 히어로즈)</h3>
+          <p>
+            A nonstop 2D squad auto-battler featuring diverse hero classes, strategic card sockets, and fast-paced progression.
+          </p>
+        </div>
+        <div class="card">
+          <span class="tag">Mobile · Casual Arcade</span>
+          <h3>Drag Slam (드래그슬램)</h3>
+          <p>
+            A physics-based 2D arcade basketball game with intuitive drag-to-shoot controls, moving hoops, and combo challenges.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact &amp; Support</h2>
+      <div class="contact-box">
+        <p><strong>Studio Name:</strong> CoreeStudio (고리스튜디오)</p>
+        <p><strong>Email:</strong> <a href="mailto:korafa@naver.com">korafa@naver.com</a></p>
+        <p><strong>Country:</strong> Republic of Korea</p>
+        <p style="margin-top: 12px; font-size: 0.9rem;">
+          For business inquiries, player support, or data deletion requests, please contact us via email.
+        </p>
+      </div>
+    </section>
+
+    <section id="privacy" class="policy">
+      <h2>Privacy Policy (개인정보처리방침)</h2>
+      <p><strong>Effective Date:</strong> December 18, 2026</p>
+      <p>
+        CoreeStudio (고리스튜디오) respects your privacy. This Privacy Policy explains how our mobile applications and games handle user information.
+      </p>
+
+      <h3>1. Information We Collect</h3>
+      <p>
+        Our games do not directly collect personally identifiable information (such as name, address, or phone number) unless you voluntarily contact us via email for customer support.
+        Third-party services integrated into our apps (such as Google Play Services, Google AdMob, or Unity Services) may automatically collect device identifiers, crash logs, and analytics data in accordance with their own privacy policies.
+      </p>
+
+      <h3>2. Use of Information</h3>
+      <p>
+        Collected technical data is used solely to provide game services, display advertisements, process in-app purchases, fix bugs, and improve gameplay quality.
+      </p>
+
+      <h3>3. Data Retention &amp; Deletion</h3>
+      <p>
+        If you wish to request deletion of any support correspondence or inquire about data handled by our apps, please email us at <a href="mailto:korafa@naver.com" style="color: var(--accent);">korafa@naver.com</a>.
+      </p>
+
+      <h3>4. Contact</h3>
+      <p>
+        CoreeStudio (고리스튜디오) · Email: korafa@naver.com
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 CoreeStudio (고리스튜디오). All rights reserved.
+  </footer>
+</body>
+</html>
